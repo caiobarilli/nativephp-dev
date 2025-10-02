@@ -15,6 +15,6 @@ Este projeto cria um ambiente **local** para desenvolvimento com **NativePHP**, 
 ### 1. Clonar o projeto
 
 ```bash
-git clone https://github.com/seu-repo/nativephp-dev.git
+git clone git@github.com:caiobarilli/nativephp-dev.git
 cd nativephp-dev
 ```
