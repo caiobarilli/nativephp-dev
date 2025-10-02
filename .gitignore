@@ -1,0 +1,39 @@
+# Arquivos de estado do Terraform
+*.tfstate
+*.tfstate.*
+
+# Logs de crash
+crash.log
+crash.*.log
+
+# Diretórios de cache e configuração do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Overrides locais que não devem ir para o Git
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Planos gerados localmente
+*.tfplan
+
+# Pastas de build temporárias
+app/vendor/
+app/node_modules/
+app/storage/
+app/.env
+
+# Arquivos de sistema comuns
+.DS_Store
+Thumbs.db
+
+# Logs de containers
+*.log
+
+# Arquivos de IDE/editors
+.vscode/
+.idea/
+*.swp
+*.swo
